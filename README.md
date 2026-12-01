@@ -82,8 +82,9 @@ I tinker with things until I understand them, then build something new with what
 | Repository | ⭐ | Merged PRs | Reviews | Issues |
 |---|---|---|---|---|
 | [c2siorg/dataloom](https://github.com/c2siorg/dataloom) | 34 | 14 | 0 | 7 |
+| [idevsec/identaBar](https://github.com/idevsec/identaBar) | 2 | 5 | 0 | 5 |
 
-**Totals:** 14 merged PRs · 7 issues &nbsp;·&nbsp; *updated 2026-11-30*
+**Totals:** 19 merged PRs · 12 issues &nbsp;·&nbsp; *updated 2026-12-01*
 <!-- STATS:END -->
 
 ---
